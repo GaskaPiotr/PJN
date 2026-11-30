@@ -1,2 +1,0 @@
-psycopg[binary]==3.3.9
-reportlab>=4,<5
