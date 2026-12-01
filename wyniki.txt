@@ -1,0 +1,29 @@
+=== Reprezentacja: BoW (wymiar: (8529, 8060)) ===
+  NaiveBayes [RandomSearch] -> Acc: 0.7642, F1: 0.7637
+  NaiveBayes [GridSearch]   -> Acc: 0.7642, F1: 0.7637
+  LogisticRegression [RandomSearch] -> Acc: 0.7665, F1: 0.7658
+  LogisticRegression [GridSearch]   -> Acc: 0.7665, F1: 0.7658
+  LinearSVC [RandomSearch] -> Acc: 0.7604, F1: 0.7604
+  LinearSVC [GridSearch]   -> Acc: 0.7604, F1: 0.7604
+  SVC_RBF [RandomSearch] -> Acc: 0.7557, F1: 0.7567
+  SVC_RBF [GridSearch]   -> Acc: 0.7557, F1: 0.7567
+
+=== Reprezentacja: TFIDF_word (wymiar: (8529, 12701)) ===
+  NaiveBayes [RandomSearch] -> Acc: 0.7731, F1: 0.7728
+  NaiveBayes [GridSearch]   -> Acc: 0.7731, F1: 0.7728
+  LogisticRegression [RandomSearch] -> Acc: 0.7647, F1: 0.7643
+  LogisticRegression [GridSearch]   -> Acc: 0.7647, F1: 0.7643
+  LinearSVC [RandomSearch] -> Acc: 0.7557, F1: 0.7560
+  LinearSVC [GridSearch]   -> Acc: 0.7557, F1: 0.7560
+  SVC_RBF [RandomSearch] -> Acc: 0.7656, F1: 0.7637
+  SVC_RBF [GridSearch]   -> Acc: 0.7656, F1: 0.7637
+
+=== Reprezentacja: TFIDF_char (wymiar: (8529, 45785)) ===
+  NaiveBayes [RandomSearch] -> Acc: 0.7632, F1: 0.7635
+  NaiveBayes [GridSearch]   -> Acc: 0.7632, F1: 0.7635
+  LogisticRegression [RandomSearch] -> Acc: 0.7595, F1: 0.7624
+  LogisticRegression [GridSearch]   -> Acc: 0.7595, F1: 0.7624
+  LinearSVC [RandomSearch] -> Acc: 0.7647, F1: 0.7663
+  LinearSVC [GridSearch]   -> Acc: 0.7647, F1: 0.7663
+  SVC_RBF [RandomSearch] -> Acc: 0.7797, F1: 0.7804
+  SVC_RBF [GridSearch]   -> Acc: 0.7797, F1: 0.7804
